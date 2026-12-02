@@ -1,0 +1,14 @@
+
+{
+  "name": "chid-tool",
+  "version": "1.0.0",
+  "description": "Student document and PDF toolkit",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

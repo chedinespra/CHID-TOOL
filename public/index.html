@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f2ff">
+  <title>CHID TOOL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="brand" href="#">
+      <span class="brand-icon">✿</span>
+      <span>CHID TOOL</span>
+    </a>
+
+    <nav>
+      <a href="#tools">Tools</a>
+      <a href="#about">About</a>
+      <button class="nav-button" id="projectInfoBtn">Project Info ↗</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">✦ YOUR STUDENT TOOLKIT</span>
+        <h1>Make your school<br>work <span>easier.</span></h1>
+        <p>
+          Your simple and friendly space for PDF, image,
+          and document tools. Get your school tasks done
+          with less stress.
+        </p>
+        <a class="primary-button" href="#tools">Explore tools <span>→</span></a>
+        <div class="hero-note">♡ Simple tools. Easier school days.</div>
+      </div>
+
+      <div class="hero-art">
+        <div class="art-glow"></div>
+        <div class="document-card">
+          <div class="document-top">
+            <span class="doc-dot pink"></span>
+            <span class="doc-dot blue"></span>
+            <span class="doc-dot purple"></span>
+          </div>
+          <div class="document-icon">PDF</div>
+          <div class="doc-line long"></div>
+          <div class="doc-line"></div>
+          <div class="doc-line short"></div>
+          <div class="document-footer">Your files, organized ♡</div>
+        </div>
+        <div class="floating-icon icon-one">✧</div>
+        <div class="floating-icon icon-two">♡</div>
+        <div class="floating-icon icon-three">✿</div>
+      </div>
+    </section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">✦ WORK SMARTER</span>
+          <h2>What do you need <span>today?</span></h2>
+          <p>Choose a tool and let us help with your files.</p>
+        </div>
+        <span class="tool-count">6 TOOLS</span>
+      </div>
+
+      <div class="tools-grid">
+
+        <button class="tool-card lavender" data-tool="pdf-to-image">
+          <span class="tool-icon">▧</span>
+          <span class="tool-name">PDF to Image</span>
+          <span class="tool-description">Turn PDF pages into JPG or PNG images.</span>
+          <span class="tool-action">Open tool <span>↗</span></span>
+        </button>
+
+        <button class="tool-card blue" data-tool="images-to-pdf">
+          <span class="tool-icon">▣</span>
+          <span class="tool-name">Images to PDF</span>
+          <span class="tool-description">Combine your pictures into one PDF.</span>
+          <span class="tool-action">Open tool <span>↗</span></span>
+        </button>
+
+        <button class="tool-card pink" data-tool="merge-pdf">
+          <span class="tool-icon">⊕</span>
+          <span class="tool-name">Merge PDF</span>
+          <span class="tool-description">Join multiple PDF files together.</span>
+          <span class="tool-action">Open tool <span>↗</span></span>
+        </button>
+
+        <button class="tool-card mint" data-tool="split-pdf">
+          <span class="tool-icon">⤢</span>
+          <span class="tool-name">Split PDF</span>
+          <span class="tool-description">Extract the pages you need.</span>
+          <span class="tool-action">Open tool <span>↗</span></span>
+        </button>
+
+        <button class="tool-card peach" data-tool="compress-image">
+          <span class="tool-icon">⇣</span>
+          <span class="tool-name">Compress Image</span>
+          <span class="tool-description">Reduce image file size with ease.</span>
+          <span class="tool-action">Open tool <span>↗</span></span>
+        </button>
+
+        <button class="tool-card yellow" data-tool="resize-image">
+          <span class="tool-icon">⤡</span>
+          <span class="tool-name">Resize Image</span>
+          <span class="tool-description">Change image dimensions easily.</span>
+          <span class="tool-action">Open tool <span>↗</span></span>
+        </button>
+
+      </div>
+    </section>
+
+    <section class="privacy-section">
+      <div class="privacy-icon">♡</div>
+      <div>
+        <h3>Your files matter.</h3>
+        <p>Supported tools process your files directly in your browser. Your documents are not uploaded to our server.</p>
+      </div>
+      <span class="privacy-label">PRIVATE BY DESIGN</span>
+    </section>
+
+    <section class="about-section" id="about">
+      <span class="eyebrow">✦ MADE FOR STUDENTS</span>
+      <h2>Less file stress.<br><span>More time to learn.</span></h2>
+      <p>
+        CHID TOOL brings useful document tools together
+        in one simple place, helping make everyday school
+        tasks a little easier.
+      </p>
+      <button class="secondary-button" id="aboutInfoBtn">
+        Full information about this project ↗
+      </button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">✿ CHID TOOL</div>
+    <p>Made to make student life easier ♡</p>
+    <span>© 2026 CHID TOOL</span>
+  </footer>
+
+  <!-- Tool dialog -->
+  <dialog id="toolDialog" class="modal">
+    <div class="modal-header">
+      <div>
+        <span class="eyebrow">✦ YOUR TOOL</span>
+        <h2 id="toolTitle">PDF Tool</h2>
+      </div>
+      <button class="close-button" data-close="toolDialog">×</button>
+    </div>
+    <div id="toolContent"></div>
+  </dialog>
+
+  <!-- Project information dialog -->
+  <dialog id="infoDialog" class="modal info-modal">
+    <div class="modal-header">
+      <div>
+        <span class="eyebrow">✦ PROJECT DETAILS</span>
+        <h2>Full Project Information</h2>
+      </div>
+      <button class="close-button" data-close="infoDialog">×</button>
+    </div>
+
+    <div class="developer-card">
+      <div class="developer-avatar">C</div>
+      <div>
+        <span class="eyebrow">DEVELOPER</span>
+        <h3>CHIDEN PAUL ESPRA</h3>
+        <p>Creator and developer of CHID TOOL</p>
+      </div>
+    </div>
+
+    <div class="info-list">
+      <div><span>Project name</span><strong>CHID TOOL</strong></div>
+      <div><span>Created</span><strong>December 2, 2026</strong></div>
+      <div><span>Version</span><strong>1.0.0</strong></div>
+      <div><span>Category</span><strong>Student Productivity</strong></div>
+      <div><span>Platform</span><strong>Web Application</strong></div>
+      <div><span>Frontend</span><strong>HTML, CSS, JavaScript</strong></div>
+      <div><span>Backend</span><strong>Node.js, Express</strong></div>
+      <div><span>Status</span><strong>In Development</strong></div>
+    </div>
+
+    <div class="project-purpose">
+      <h3>About this project</h3>
+      <p>
+        CHID TOOL is a web-based student productivity project
+        designed to help users convert, organize, and manage
+        PDF and image files through simple browser-based tools.
+      </p>
+    </div>
+  </dialog>
+
+  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
